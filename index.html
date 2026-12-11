@@ -107,6 +107,10 @@ details[open] summary::after{content:"−"}
 details p{margin:12px 0 0;color:var(--soft)}
 
 /* form */
+.formcard{background:#fff;border-radius:14px;padding:clamp(12px,2vw,24px);display:grid;gap:16px;box-shadow:0 20px 50px -30px rgba(11,11,16,.4)}
+.formcard iframe{width:100%;height:1250px;border:0;display:block}
+.formcard .btn{justify-self:start}
+@media(min-width:700px){.formcard iframe{height:1150px}}
 .contact{background:var(--mint)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
 form{background:#fff;border-radius:14px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;box-shadow:0 20px 50px -30px rgba(11,11,16,.4)}
@@ -273,31 +277,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <h2>Tell us what you'd like to explain</h2>
       <p class="lede" style="color:var(--ink);margin-top:16px">Send a few lines about your business and the message you want to get across. We'll come back to you with ideas and a quote.</p>
     </div>
-    <form name="enquiry" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
-      <input type="hidden" name="_subject" value="New video enquiry from the website">
-      <p class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
-      <div class="two">
-        <label>Your name<input name="name" required autocomplete="name"></label>
-        <label>Business name<input name="business" required autocomplete="organization"></label>
-      </div>
-      <div class="two">
-        <label>Email<input type="email" name="email" required autocomplete="email"></label>
-        <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
-      </div>
-      <label>Industry
-        <select name="industry">
-          <option value="">Choose one</option>
-          <option>Energy and utilities</option>
-          <option>Financial services</option>
-          <option>Property</option>
-          <option>B2B services</option>
-          <option>Other</option>
-        </select>
-      </label>
-      <label>What would you like the video to explain?<textarea name="message" required></textarea></label>
-      <button class="btn" type="submit">Send enquiry</button>
+    <div class="formcard">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScK1r7gi5oV6J3xOPUkBbyjvsI8vqCED2f3UqMWKgfIVRcK6A/viewform?embedded=true" title="Datum Studio enquiry form" loading="lazy">Loading the enquiry form…</iframe>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScK1r7gi5oV6J3xOPUkBbyjvsI8vqCED2f3UqMWKgfIVRcK6A/viewform" target="_blank" rel="noopener">Open the form in a new tab</a>
       <p class="small" style="margin:0">We use your details only to reply to your enquiry.</p>
-    </form>
+    </div>
   </div>
 </section>
 </main>
